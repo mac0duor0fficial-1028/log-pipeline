@@ -17,6 +17,7 @@ This project simulates realistic HTTP server traffic, transforms and deduplicate
 ## Pipeline Architecture
 
 ![Log Pipeline Architecture](<docs/Screenshot 2027-01-02 154053.png>)
+[Log Pipeline Interactive Architecture](https://gitdiagram.com/mac0duor0fficial-1028/log-pipeline)
 
 ## Project Structure
 
