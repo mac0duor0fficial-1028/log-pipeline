@@ -14,6 +14,10 @@ This project simulates realistic HTTP server traffic, transforms and deduplicate
 - **Containerized Stack**: Orchestrates PostgreSQL and the Python ETL runner via Docker Compose with automatic schema initialization (`sql/init.sql`).
 - **Automated CI Pipeline**: Lints Python code (ruff), validates shell scripts (shellcheck), runs an end-to-end integration test against PostgreSQL, and verifies Docker image builds on every push.
 
+## Pipeline Architecture
+
+[Log Pipeline Architecture](<>)
+
 ## Project Structure
 
 ```text
@@ -22,6 +26,7 @@ log-pipeline/
 ├── .github/workflows/    # GitHub Actions CI pipeline
 ├── docker-compose.yml    # PostgreSQL + ETL orchestration
 ├── Dockerfile            # ETL runner image
+├── docs/
 ├── logs/
 │   └── access.log        # Generated raw access logs
 ├── scripts/
